@@ -1,0 +1,11 @@
+build/
+target/
+config/app.properties
+*.log
+.idea/
+*.iml
+runtime/
+*.jar
+*.class
+*.zip
+*.backup-*

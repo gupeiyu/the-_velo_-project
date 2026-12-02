@@ -1,0 +1,5 @@
+# Copy to app.properties. Environment variables EBIKE_DB_URL / USER / PASSWORD override these values.
+db.url=jdbc:mysql://127.0.0.1:3306/ebike_rental?characterEncoding=UTF-8&connectionTimeZone=Asia/Shanghai
+db.user=ebike
+db.password=change_this_password
+app.language=zh

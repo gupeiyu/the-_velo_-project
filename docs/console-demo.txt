@@ -1,0 +1,240 @@
+表结构初始化成功。请执行 --create-admin 创建首位管理员，可选执行 --seed 添加演示数据。
+用户名（3-40 位英文字母、数字、下划线、点或短横线）： 未检测到安全终端，当前密码输入会显示在屏幕上。
+新密码（8-128 位）： 未检测到安全终端，当前密码输入会显示在屏幕上。
+再次输入新密码： 管理员创建成功，请启动程序并登录。
+已添加演示客户 alice / Demo12345! 和四辆车。演示密码公开，请登录后修改。
+演示客户 alice 已存在，本次未修改任何数据。
+数据库连接及用户表检查通过。
+用法：run [--gui | --console | --init | --create-admin | --seed | --check | --help]
+默认启动图形界面。--console 启动原控制台。
+首次使用可在登录页面打开“数据库配置与首次安装”。
+
+==================================================
+ 电动自行车租赁管理系统
+==================================================
+计费规则：人民币/小时，不足一小时按一小时计，最低一小时；使用租出时单价，计划时长仅供估算。时间统一为 Asia/Shanghai。
+
+1. 登录    2. 中文 / English    0. 退出
+请选择： 用户名（3-40 位英文字母、数字、下划线、点或短横线）： 未检测到安全终端，当前密码输入会显示在屏幕上。
+密码： 欢迎，admin。
+
+当前用户：admin | 管理员
+
+1. 客户管理    2. 车辆管理    3. 租赁历史
+4. 办理租车    5. 办理还车    6. 查看账单
+7. 登记支付    8. 收入统计    9. 修改密码
+98. 切换语言   0. 退出登录
+请选择： 
+1. 所有客户    2. 按编号/姓名搜索
+3. 添加客户    4. 修改客户    0. 返回
+请选择： 客户姓名： 手机号码： 邮箱（可留空）： 用户名（3-40 位英文字母、数字、下划线、点或短横线）： 未检测到安全终端，当前密码输入会显示在屏幕上。
+新密码（8-128 位）： 未检测到安全终端，当前密码输入会显示在屏幕上。
+再次输入新密码： 输入 1 确认，其他输入取消： 创建成功，编号：2
+
+当前用户：admin | 管理员
+
+1. 客户管理    2. 车辆管理    3. 租赁历史
+4. 办理租车    5. 办理还车    6. 查看账单
+7. 登记支付    8. 收入统计    9. 修改密码
+98. 切换语言   0. 退出登录
+请选择： 
+1. 所有客户    2. 按编号/姓名搜索
+3. 添加客户    4. 修改客户    0. 返回
+请选择： 客户 #1 | Alice Chen | 电话：13800000001 | 邮箱：alice@example.com
+客户 #2 | 测试客户 | 电话：13900000002 | 邮箱：test@example.com
+
+当前用户：admin | 管理员
+
+1. 客户管理    2. 车辆管理    3. 租赁历史
+4. 办理租车    5. 办理还车    6. 查看账单
+7. 登记支付    8. 收入统计    9. 修改密码
+98. 切换语言   0. 退出登录
+请选择： 
+1. 所有车辆    2. 可租车辆    3. 按编号/车牌/品牌/型号搜索
+4. 添加车辆    5. 修改车辆    6. 设置可用状态    0. 返回
+请选择： 车辆编码/车牌： 品牌： 型号： 每小时单价（元）： 输入 1 确认，其他输入取消： 创建成功，编号：5
+
+当前用户：admin | 管理员
+
+1. 客户管理    2. 车辆管理    3. 租赁历史
+4. 办理租车    5. 办理还车    6. 查看账单
+7. 登记支付    8. 收入统计    9. 修改密码
+98. 切换语言   0. 退出登录
+请选择： 
+Signed in: admin | Administrator
+
+1. Customers    2. E-bikes       3. Rental history
+4. Rent         5. Return         6. Bill
+7. Payment      8. Revenue        9. Change password
+98. Language    0. Sign out
+Choose: 
+Rentals: 0 | Active: 0 | Returned: 0
+Paid revenue: CNY 0.00
+Pending payments: CNY 0.00
+
+Signed in: admin | Administrator
+
+1. Customers    2. E-bikes       3. Rental history
+4. Rent         5. Return         6. Bill
+7. Payment      8. Revenue        9. Change password
+98. Language    0. Sign out
+Choose: 
+1. Sign in    2. 中文 / English    0. Exit
+Choose: Username (3-40 letters, digits, underscore, dot or hyphen): No secure terminal detected. Password input will be visible.
+Password: Welcome, alice.
+
+Signed in: alice | Customer
+
+1. Available e-bikes    2. Search / details
+3. Rent                4. Return
+5. My rental history   6. My bill
+7. Record payment      8. My profile      9. Change password
+98. Language           0. Sign out
+Choose: Bike #1 | EB-001 | Aima Urban Lite | CNY 10.00/h | Available
+Bike #2 | EB-002 | Yadea City Pro | CNY 12.00/h | Available
+Bike #3 | EB-003 | Aima Urban Lite | CNY 10.00/h | Available
+Bike #5 | UI-005 | TestBrand TestModel | CNY 15.00/h | Available
+
+Signed in: alice | Customer
+
+1. Available e-bikes    2. Search / details
+3. Rent                4. Return
+5. My rental history   6. My bill
+7. Record payment      8. My profile      9. Change password
+98. Language           0. Sign out
+Choose: Search (blank = all): Bike #1 | EB-001 | Aima Urban Lite | CNY 10.00/h | Available
+
+Signed in: alice | Customer
+
+1. Available e-bikes    2. Search / details
+3. Rent                4. Return
+5. My rental history   6. My bill
+7. Record payment      8. My profile      9. Change password
+98. Language           0. Sign out
+Choose: Customer #1 | Alice Chen | Phone: 13800000001 | Email: alice@example.com
+Bike #1 | EB-001 | Aima Urban Lite | CNY 10.00/h | Available
+Bike #2 | EB-002 | Yadea City Pro | CNY 12.00/h | Available
+Bike #3 | EB-003 | Aima Urban Lite | CNY 10.00/h | Available
+Bike #5 | UI-005 | TestBrand TestModel | CNY 15.00/h | Available
+Bike ID: Bike #1 | EB-001 | Aima Urban Lite | CNY 10.00/h | Available
+Start (yyyy-MM-dd HH:mm, Enter = now): Planned hours (1-720): Estimated charge for the planned period: CNY 20.00.
+Billing: CNY per started hour, minimum 1 hour. The checkout rate is retained; the planned period is an estimate. Times use Asia/Shanghai.
+Enter 1 to confirm; any other input cancels: Rental created. ID: 1. Use this ID to return the bike and view the bill.
+
+Signed in: alice | Customer
+
+1. Available e-bikes    2. Search / details
+3. Rent                4. Return
+5. My rental history   6. My bill
+7. Record payment      8. My profile      9. Change password
+98. Language           0. Sign out
+Choose: Rental #1 | Alice Chen | EB-001 | Start: 2026-11-05 08:00:00 | Expected: 2026-11-05 10:00:00 | Active
+Rental ID: Rental #1 | Alice Chen | EB-001 | Start: 2026-11-05 08:00:00 | Expected: 2026-11-05 10:00:00 | Active
+Return (yyyy-MM-dd HH:mm, Enter = now): Billed hours: 2 | Total: CNY 20.00
+Enter 1 to confirm; any other input cancels: Bike returned. Bill created; payment is pending.
+Rental #1 | Alice Chen | EB-001 | Start: 2026-11-05 08:00:00 | Expected: 2026-11-05 10:00:00 | Returned
+
+---------------- RENTAL BILL ----------------
+Rental ID: 1
+Start: 2026-11-05 08:00:00
+Return: 2026-11-05 09:01:00
+Billed hours: 2
+Checkout hourly rate: CNY 10.00
+Total: CNY 20.00
+Payment: Pending payment
+Method: -
+Paid at: -
+---------------------------------------------
+
+Signed in: alice | Customer
+
+1. Available e-bikes    2. Search / details
+3. Rent                4. Return
+5. My rental history   6. My bill
+7. Record payment      8. My profile      9. Change password
+98. Language           0. Sign out
+Choose: Rental ID: Rental #1 | Alice Chen | EB-001 | Start: 2026-11-05 08:00:00 | Expected: 2026-11-05 10:00:00 | Returned
+
+---------------- RENTAL BILL ----------------
+Rental ID: 1
+Start: 2026-11-05 08:00:00
+Return: 2026-11-05 09:01:00
+Billed hours: 2
+Checkout hourly rate: CNY 10.00
+Total: CNY 20.00
+Payment: Pending payment
+Method: -
+Paid at: -
+---------------------------------------------
+
+Signed in: alice | Customer
+
+1. Available e-bikes    2. Search / details
+3. Rent                4. Return
+5. My rental history   6. My bill
+7. Record payment      8. My profile      9. Change password
+98. Language           0. Sign out
+Choose: Rental ID: Rental #1 | Alice Chen | EB-001 | Start: 2026-11-05 08:00:00 | Expected: 2026-11-05 10:00:00 | Returned
+
+---------------- RENTAL BILL ----------------
+Rental ID: 1
+Start: 2026-11-05 08:00:00
+Return: 2026-11-05 09:01:00
+Billed hours: 2
+Checkout hourly rate: CNY 10.00
+Total: CNY 20.00
+Payment: Pending payment
+Method: -
+Paid at: -
+---------------------------------------------
+This records a manually confirmed payment only. No bank or payment gateway is connected.
+1. Cash    2. Card    3. Transfer
+Choose: Enter 1 to confirm; any other input cancels: Payment recorded.
+Rental #1 | Alice Chen | EB-001 | Start: 2026-11-05 08:00:00 | Expected: 2026-11-05 10:00:00 | Returned
+
+---------------- RENTAL BILL ----------------
+Rental ID: 1
+Start: 2026-11-05 08:00:00
+Return: 2026-11-05 09:01:00
+Billed hours: 2
+Checkout hourly rate: CNY 10.00
+Total: CNY 20.00
+Payment: Paid
+Method: Transfer
+Paid at: 2026-11-06 17:05:50
+---------------------------------------------
+
+Signed in: alice | Customer
+
+1. Available e-bikes    2. Search / details
+3. Rent                4. Return
+5. My rental history   6. My bill
+7. Record payment      8. My profile      9. Change password
+98. Language           0. Sign out
+Choose: 0. All rentals    1. Active rentals    2. Returned rentals
+Choose: Rental #1 | Alice Chen | EB-001 | Start: 2026-11-05 08:00:00 | Expected: 2026-11-05 10:00:00 | Returned
+
+Signed in: alice | Customer
+
+1. Available e-bikes    2. Search / details
+3. Rent                4. Return
+5. My rental history   6. My bill
+7. Record payment      8. My profile      9. Change password
+98. Language           0. Sign out
+Choose: No secure terminal detected. Password input will be visible.
+Password: No secure terminal detected. Password input will be visible.
+New password (8-128 characters): No secure terminal detected. Password input will be visible.
+Repeat new password: Saved.
+
+Signed in: alice | Customer
+
+1. Available e-bikes    2. Search / details
+3. Rent                4. Return
+5. My rental history   6. My bill
+7. Record payment      8. My profile      9. Change password
+98. Language           0. Sign out
+Choose: 
+1. Sign in    2. 中文 / English    0. Exit
+Choose: 
+1. 登录    2. 中文 / English    0. 退出
+请选择： 再见。
